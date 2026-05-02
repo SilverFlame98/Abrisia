@@ -1,0 +1,118 @@
+{
+  "project_name": "Système de Gestion B2B (Devis & Kits)",
+  "theme": "light",
+  "archetype": "Archetype 4 (Swiss & High-Contrast)",
+  "emotional_tone": "Professional, authoritative, technically precise, and highly reliable. European/French enterprise aesthetic.",
+  "design_philosophy": "Function-first. Information clarity and data preservation are paramount. Zero data loss. Everything is highly visible, structured, and deliberate.",
+  "colors": {
+    "background": {
+      "default": "#FFFFFF",
+      "subtle": "#F4F4F5",
+      "muted": "#E4E4E7"
+    },
+    "text": {
+      "primary": "#09090B",
+      "secondary": "#52525B",
+      "tertiary": "#71717A"
+    },
+    "primary": {
+      "default": "#0F172A",
+      "hover": "#1E293B",
+      "foreground": "#FFFFFF"
+    },
+    "accent": {
+      "default": "#2563EB",
+      "hover": "#1D4ED8",
+      "foreground": "#FFFFFF",
+      "note": "French Blue tone used strictly for primary CTAs like 'Soumettre le devis' or 'Uploader'"
+    },
+    "status": {
+      "error": "#EF4444",
+      "error_bg": "#FEF2F2",
+      "success": "#22C55E",
+      "success_bg": "#F0FDF4",
+      "warning": "#F59E0B"
+    },
+    "border": {
+      "default": "#E4E4E7",
+      "focus": "#2563EB"
+    }
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Cabinet Grotesk, sans-serif",
+      "weight": "font-bold to font-black",
+      "tracking": "tracking-tight",
+      "rules": "Never use Inter for headings. Keep headings sharp, authoritative, and strictly left-aligned in dashboards."
+    },
+    "body": {
+      "font_family": "IBM Plex Sans, sans-serif",
+      "weight": "font-normal",
+      "tracking": "tracking-normal",
+      "rules": "Optimized for dense data tables and technical documentation."
+    },
+    "scales": {
+      "h1": "text-4xl sm:text-5xl",
+      "h2": "text-2xl sm:text-3xl",
+      "h3": "text-xl sm:text-2xl",
+      "body": "text-base",
+      "small": "text-sm",
+      "tiny": "text-xs tracking-[0.2em] uppercase"
+    }
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "Tailwind spacing. Use generous padding (p-6, p-8) for forms and dense padding (p-2, p-4) for data tables to maximize viewport usage.",
+    "dashboard_grid": "Mode B: The 'Control Room' Grid. grid-cols-1 md:grid-cols-4 lg:grid-cols-6 with gap-4. Every pixel utilized.",
+    "public_form_grid": "Mode A: Bento Layout for the public 'Devis' form. grid-cols-1 md:grid-cols-8 gap-8. Wide, breathable, trustworthy.",
+    "alignment": "Left-align dense data, labels, and inputs. Do not center-align form elements.",
+    "borders_and_radius": "Technical look. Max border-radius of 6px (rounded-md). Use 1px solid borders for definition instead of soft shadows."
+  },
+  "components": {
+    "buttons": "Flat, solid colors. No gradients. Use sharp radii. Hover states must have explicit background and text color shifts.",
+    "forms": "Inputs must have clear 1px borders, high contrast on focus (ring-2 ring-blue-600). Always use Shadcn Input, Select, and Form primitives. Labels must be bold and left-aligned.",
+    "data_tables": "Use Shadcn Table. Implement frozen headers for scrolling, explicit sort icons, and dense rows for Kits management.",
+    "file_upload": "CRITICAL. Must be a highly visible drag-and-drop zone (border-2 border-dashed border-zinc-300 hover:border-blue-500 bg-zinc-50). Must list uploaded files below with icon, size, and a 'delete' button. Supports photos, sketches, PDF, DWG.",
+    "cards": "Cardless or Grid Borders approach for dashboards. Minimal drop-shadows, rely on structural borders.",
+    "navigation": "Solid background header (bg-white border-b border-zinc-200). Sticky top z-50. Clearly defined active states for 'Devis', 'Kits', 'Inspiration'."
+  },
+  "motion_and_interactions": {
+    "hover": "Crisp, fast transitions (duration-150 ease-in-out). Buttons translate-y-[1px] on active.",
+    "loading": "Use skeleton loaders for data tables. Avoid full screen spinners.",
+    "feedback": "Use Sonner for toast notifications on EVERY successful action (upload, save, delete) to assure users data is safe."
+  },
+  "testing": {
+    "data_testid": "MANDATORY. Every form input, submit button, row action, and file upload zone must have a data-testid. E.g., 'devis-submit-btn', 'file-upload-zone', 'kit-row-123'."
+  },
+  "icons": {
+    "library": "lucide-react",
+    "usage": "Use sharp, technical icons. UploadCloud for file drops, FileText for PDF, FileImage for photos, FileBox for Kits."
+  },
+  "media": {
+    "placeholder_images": [
+      {
+        "url": "https://images.unsplash.com/photo-1762146828422-50a8bd416d3c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHxhcmNoaXRlY3R1cmFsJTIwdGVjaG5pY2FsJTIwZHJhd2luZyUyMGJsdWVwcmludHxlbnwwfHx8fDE3Nzc3NjMyMjd8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Architectural blueprints spread out on a surface. Use for 'Kits' or 'Inspiration' empty states/headers.",
+        "category": "kits_header"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1748346918817-0b1b6b2f9bab?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBvZmZpY2UlMjB3b3JrZXJzfGVufDB8fHx8MTc3Nzc2MzIyN3ww&ixlib=rb-4.1.0&q=85",
+        "description": "People working at desks in a modern office. Use for Employee Space login or dashboard welcome banner.",
+        "category": "employee_login"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8691842/pexels-photo-8691842.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Diverse office workers collaborating. Use as background or feature image for Admin portal.",
+        "category": "admin_dashboard"
+      }
+    ]
+  },
+  "critical_instructions_to_main_agent": [
+    "Prioritize data flow. The user reported CRITICAL bugs: missing info in emails, incomplete admin data, and upload failures.",
+    "Implement robust error handling and multi-part form data processing for the Devis multi-file upload.",
+    "Do not use generic HTML inputs for files. Implement a Shadcn-based or React Dropzone-based component with clear state management.",
+    "For Kits, ensure form state is deeply bound to the database so modifications do not disappear.",
+    "All uploaded images in Kits & Inspiration MUST be saved to a permanent storage directory, not a temporary folder.",
+    "Apply Archetype 4 styles: High contrast, functional tables, no blurry glassmorphism in data views.",
+    "Add 'data-testid' to all interactive elements to support regression testing."
+  ]
+}
